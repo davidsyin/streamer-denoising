@@ -1,0 +1,29 @@
+{
+  "mean": [
+    0.0001009492149580763,
+    -1337.2226141639608,
+    -11080.588997904937
+  ],
+  "std": [
+    0.009536900100447521,
+    26799.212248852727,
+    103944.68143153646
+  ],
+  "noise_rms": [
+    0.003014271018050353,
+    0.0,
+    0.0
+  ],
+  "current_noise_rms": [
+    402.2371301345677,
+    650.4206828470283
+  ],
+  "source": "training split only, all pixels",
+  "cell_current_noise_rms_A": 5.659072104666046e-05,
+  "data_version": "charge_only_v2",
+  "channels": [
+    "charge_density",
+    "electron_velocity_r",
+    "electron_velocity_z"
+  ]
+}

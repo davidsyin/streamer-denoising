@@ -1,0 +1,26 @@
+{
+  "input": "/home/mcwave/code/physics/VM/paper-replications/cwi-35069/training-data-1000/data_all_full_diff.npy",
+  "label": "/home/mcwave/code/physics/VM/paper-replications/cwi-35069/training-data-1000/data_all_full_diff_label.npy",
+  "split": "/home/mcwave/code/physics/VM/paper-replications/cwi-35069/training-data-full-diff/split-indices.json",
+  "seed": 2021,
+  "epochs": 1000,
+  "batch_size": 1,
+  "learning_rate": 1e-06,
+  "alpha": 100.0,
+  "weight_factor": 0.025,
+  "clipvalue": 100.0,
+  "filters": 12,
+  "l": 6,
+  "m": 4,
+  "radius_m": 0.015,
+  "length_m": 0.1,
+  "correction_std": 0.002933685425410852,
+  "conservation_tolerance": 2e-06,
+  "normalization": "No centering/scaling; physical density multiplied by radial cell-center index inside model",
+  "target": "Clean field = noisy + supplied correction; predicted correction = output - input",
+  "model": "PyTorch port of paper CC architecture with exact kernel normalization and both-boundary folding",
+  "full_grid_shape": [
+    10240,
+    1536
+  ]
+}
